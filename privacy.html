@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — hermes-gmail</title>
+<style>
+  :root { color-scheme: dark }
+  body { margin: 0; background: #0d1117; color: #e6edf3;
+         font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.5rem 5rem }
+  h1 { font-size: 1.5rem; letter-spacing: -.01em }
+  h2 { font-size: 1.05rem; margin-top: 2rem }
+  p, li { color: #9aa7b4 }
+  a { color: #6ea8fe }
+  code { background: #161b22; padding: .1rem .35rem; border-radius: 4px; font-size: .9em }
+  footer { margin-top: 3rem; font-size: .85rem; color: #6b7785 }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy — hermes-gmail</h1>
+  <p><em>Last updated 27 November 2026.</em></p>
+
+  <p>
+    hermes-gmail is a personal, single-user application. It is not offered as a service and
+    has exactly one user: the Google account owner who created it and consented to it.
+  </p>
+
+  <h2>What it accesses</h2>
+  <p>
+    With the owner's explicit consent, it uses Google APIs to access the owner's own Gmail
+    messages, Google Calendar, Google Drive files, Google Docs, Google Sheets and Google
+    Contacts — read-only except for Gmail, where it may also send mail and apply labels
+    at the owner's instruction.
+  </p>
+
+  <h2>Where data goes</h2>
+  <ul>
+    <li>No Google user data is transmitted to any third party.</li>
+    <li>No Google user data is stored on any server operated by anyone.</li>
+    <li>Content is processed locally on the owner's own computer.</li>
+    <li>Nothing is used for advertising, profiling, or training machine-learning models.</li>
+  </ul>
+
+  <h2>Credentials</h2>
+  <p>
+    OAuth client credentials and refresh tokens are stored only on the owner's computer,
+    under <code>~/.hermes/</code>, readable by the owner's user account alone. Access can be
+    revoked at any time at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  </p>
+
+  <h2>Retention and deletion</h2>
+  <p>
+    Locally cached data exists only for the duration of a task. Deleting
+    <code>~/.hermes/google_token.json</code> removes the stored token; revoking access in the
+    Google Account removes the grant itself.
+  </p>
+
+  <h2>Limited use</h2>
+  <p>
+    hermes-gmail's use of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+    Services User Data Policy</a>, including the Limited Use requirements.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:bradroyes@gmail.com">bradroyes@gmail.com</a></p>
+
+  <footer><a href="index.html">← hermes-gmail</a></footer>
+</main>
+</body>
+</html>
